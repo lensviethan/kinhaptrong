@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="robots" content="noindex, nofollow">
+<title>Mắt Hàn Việt · Quản lý ký gửi</title>
+<link rel="icon" href="/favicon.ico">
+<style>
+  html,body{margin:0;height:100%;background:#fff;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  iframe{position:fixed;inset:0;width:100%;height:100%;border:0;display:block}
+  .msg{max-width:520px;margin:12vh auto;padding:24px;text-align:center;color:#333;line-height:1.6}
+  .msg a{color:#c8371e}
+  #loading{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;color:#888;font-size:15px;pointer-events:none}
+</style>
+</head>
+<body>
+<div id="loading">Đang mở hệ thống quản lý…</div>
+<script>
+  /* ====== DÁN LINK WEB APP APPS SCRIPT (kết thúc bằng /exec) VÀO DƯỚI ĐÂY ====== */
+  var APP_URL = 'https://script.google.com/macros/s/AKfycbx8Cx-6jNzIcwxZqdqIMIPyCM63odTzJmkf9oF5X5iuw50KVIbotO8Oi_Z63S3DgusA/exec';
+  /* ============================================================================ */
+  (function () {
+    var ok = /^https:\/\/script\.google\.com\/macros\/s\/[^/]+\/exec/.test(APP_URL);
+    var load = document.getElementById('loading');
+    if (!ok) {
+      load.remove();
+      document.body.insertAdjacentHTML('beforeend',
+        '<div class="msg"><b>Chưa cấu hình link hệ thống.</b><br>Mở file app/index.html, dán link Web App Apps Script (dạng https://script.google.com/macros/s/…/exec) vào biến APP_URL.</div>');
+      return;
+    }
+    var f = document.createElement('iframe');
+    f.src = APP_URL + location.search;
+    f.title = 'Mắt Hàn Việt · Quản lý ký gửi';
+    f.allow = 'clipboard-write';
+    f.onload = function () { load.remove(); };
+    document.body.appendChild(f);
+    document.body.insertAdjacentHTML('beforeend',
+      '<noscript><div class="msg"><a href="' + APP_URL + '">Mở hệ thống quản lý</a></div></noscript>');
+  })();
+</script>
+</body>
+</html>
