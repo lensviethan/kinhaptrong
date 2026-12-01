@@ -6,18 +6,52 @@
 <meta name="theme-color" content="#ffffff">
 <meta name="robots" content="noindex, nofollow">
 <title>Mắt Hàn Việt · Quản lý ký gửi</title>
-<link rel="icon" href="/favicon.ico">
+<link rel="manifest" href="/app/manifest.webmanifest">
+<link rel="icon" type="image/png" href="/app/icon-192.png">
+<link rel="apple-touch-icon" href="/app/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Mắt Hàn Việt">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <style>
   html,body{margin:0;height:100%;background:#fff;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
   iframe{position:fixed;inset:0;width:100%;height:100%;border:0;display:block}
   .msg{max-width:520px;margin:12vh auto;padding:24px;text-align:center;color:#333;line-height:1.6}
   .msg a{color:#c8371e}
+  #guide{position:fixed;inset:0;background:rgba(0,0,0,.55);display:none;align-items:flex-end;justify-content:center;z-index:10}
+  #guide .box{background:#fff;border-radius:16px 16px 0 0;padding:22px 20px 28px;max-width:520px;width:100%;line-height:1.6;color:#222}
+  #guide b{color:#c8371e}#guide button{margin-top:14px;width:100%;min-height:46px;border:0;border-radius:10px;background:#141312;color:#fff;font-size:16px}
   #loading{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;color:#888;font-size:15px;pointer-events:none}
 </style>
 </head>
 <body>
+<div id="guide"><div class="box"></div></div>
 <div id="loading">Đang mở hệ thống quản lý…</div>
 <script>
+  /* ---------- cài app (PWA) ---------- */
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('/app/sw.js', { scope: '/app/' }).catch(function () {});
+  var dp = null, child = null;
+  var standalone = (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
+  var ios = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  function notify() { if (child) try { child.postMessage({ kg: 'state', standalone: standalone, canPrompt: !!dp, ios: ios }, '*'); } catch (e) {} }
+  function guide() {
+    var g = document.getElementById('guide');
+    g.querySelector('.box').innerHTML = (ios
+      ? '<div style="font-size:18px;font-weight:700;margin-bottom:6px">Cài app trên iPhone / iPad</div>1. Mở trang này bằng <b>Safari</b>.<br>2. Bấm nút <b>Chia sẻ</b> (ô vuông có mũi tên lên) ở thanh dưới.<br>3. Chọn <b>Thêm vào MH chính</b> → bấm <b>Thêm</b>.'
+      : '<div style="font-size:18px;font-weight:700;margin-bottom:6px">Cài app trên điện thoại</div>1. Mở trang này bằng <b>Chrome</b>.<br>2. Bấm nút menu <b>⋮</b> ở góc trên bên phải.<br>3. Chọn <b>Cài đặt ứng dụng</b> hoặc <b>Thêm vào màn hình chính</b>.')
+      + '<button type="button" onclick="document.getElementById(\'guide\').style.display=\'none\'">Đã hiểu</button>';
+    g.style.display = 'flex';
+  }
+  function install() { if (dp) { dp.prompt(); dp.userChoice.then(function () { dp = null; notify(); }); } else guide(); }
+  window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); dp = e; notify(); });
+  window.addEventListener('appinstalled', function () { dp = null; standalone = true; notify(); });
+  window.addEventListener('message', function (e) {
+    if (!/(\.googleusercontent\.com|script\.google\.com)$/.test(String(e.origin).replace(/^https:\/\//, ''))) return;
+    var d = e.data || {};
+    if (d.kg === 'hello') { child = e.source; notify(); }
+    else if (d.kg === 'install') { install(); }
+  });
+  if (/[?&]install=1/.test(location.search) && !standalone) setTimeout(function () { dp ? null : guide(); }, 1500);
   /* ====== DÁN LINK WEB APP APPS SCRIPT (kết thúc bằng /exec) VÀO DƯỚI ĐÂY ====== */
   var APP_URL = 'https://script.google.com/macros/s/AKfycbx8Cx-6jNzIcwxZqdqIMIPyCM63odTzJmkf9oF5X5iuw50KVIbotO8Oi_Z63S3DgusA/exec';
   /* ============================================================================ */
@@ -31,7 +65,7 @@
       return;
     }
     var f = document.createElement('iframe');
-    f.src = APP_URL + location.search;
+    f.src = APP_URL + location.search.replace(/[?&]install=1/, '').replace(/^&/, '?');
     f.title = 'Mắt Hàn Việt · Quản lý ký gửi';
     f.allow = 'clipboard-write';
     f.onload = function () { load.remove(); };
