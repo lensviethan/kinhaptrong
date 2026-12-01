@@ -284,8 +284,8 @@
   "stores": [
    "qeye-lens-dien-bien-phu-ben-tre"
   ],
-  "status": "todo",
-  "date": null
+  "status": "draft",
+  "date": "2026-12-01"
  },
  {
   "slug": "mua-kinh-ap-trong-cao-lanh",
@@ -295,8 +295,8 @@
   "stores": [
    "qeye-lens-dien-bien-phu-cao-lanh"
   ],
-  "status": "todo",
-  "date": null
+  "status": "draft",
+  "date": "2026-12-01"
  },
  {
   "slug": "mua-kinh-ap-trong-sa-dec",
@@ -306,8 +306,8 @@
   "stores": [
    "qeye-lens-sa-dec"
   ],
-  "status": "todo",
-  "date": null
+  "status": "draft",
+  "date": "2026-12-01"
  },
  {
   "slug": "mua-kinh-ap-trong-soc-trang",
@@ -317,8 +317,8 @@
   "stores": [
    "qeye-lens-le-hong-phong-soc-trang"
   ],
-  "status": "todo",
-  "date": null
+  "status": "draft",
+  "date": "2026-12-01"
  },
  {
   "slug": "mua-kinh-ap-trong-bac-lieu",
@@ -328,8 +328,8 @@
   "stores": [
    "qeye-lens-tran-phu-bac-lieu"
   ],
-  "status": "todo",
-  "date": null
+  "status": "draft",
+  "date": "2026-12-01"
  },
  {
   "slug": "mua-kinh-ap-trong-tra-vinh",
