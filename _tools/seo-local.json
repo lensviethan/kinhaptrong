@@ -339,8 +339,8 @@
   "stores": [
    "qeye-lens-le-loi-tra-vinh"
   ],
-  "status": "todo",
-  "date": null
+  "status": "draft",
+  "date": "2026-12-02"
  },
  {
   "slug": "mua-kinh-ap-trong-go-cong",
@@ -350,8 +350,8 @@
   "stores": [
    "qeye-lens-an-go-cong"
   ],
-  "status": "todo",
-  "date": null
+  "status": "draft",
+  "date": "2026-12-02"
  },
  {
   "slug": "mua-kinh-ap-trong-can-giuoc",
@@ -361,8 +361,8 @@
   "stores": [
    "qeye-lens-can-giuoc"
   ],
-  "status": "todo",
-  "date": null
+  "status": "draft",
+  "date": "2026-12-02"
  },
  {
   "slug": "mua-kinh-ap-trong-hon-dat",
@@ -372,7 +372,7 @@
   "stores": [
    "qeye-lens-hon-dat"
   ],
-  "status": "todo",
-  "date": null
+  "status": "draft",
+  "date": "2026-12-02"
  }
 ]
