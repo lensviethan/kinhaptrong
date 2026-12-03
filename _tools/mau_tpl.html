@@ -398,7 +398,7 @@ $("#stores").innerHTML=STORES.map(function(s){return '<li class="store"><span cl
 var md=$("#buy");
 var ALL=__ALLSTORES__,buyId="";
 function nz(s){return String(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/đ/g,"d")}
-function buyRender(){var q=nz($("#buyQ").value.trim()),L=q?ALL.filter(function(s){return nz(s.n+" "+s.a).indexOf(q)>=0}):STORES;
+function buyRender(){var q=nz($("#buyQ").value.trim()),L=q?ALL.filter(function(s){return nz(s.n+" "+s.a).indexOf(q)>=0}):ALL.filter(function(s){return s.u===PRI}).concat(STORES.filter(function(s){return s.u!==PRI}));
  $("#buyList").innerHTML=L.length?L.map(function(s){return '<a class="opt" href="'+s.u+'#'+encodeURIComponent(buyId)+'"><span><b>'+esc(s.n)+'</b><span>'+esc(s.a)+'</span></span><span aria-hidden="true">→</span></a>'}).join(""):'<p class="bq-e">Chưa có đại lý ở khu vực này. <a href="https://m.me/kinhaptrong.com.vn" target="_blank" rel="noopener">Nhắn Messenger</a> để được giao tận nơi.</p>'}
 function openBuy(id){var p=byId[id];buyId=id;$("#buyT").textContent=p?"Mua "+p.n:"Chọn cửa hàng";$("#buyP").textContent="Chọn cửa hàng gần bạn hoặc tìm theo quận, tỉnh thành.";
  $("#buyQ").value="";buyRender();md.classList.add("on");setTimeout(function(){var a=matchMedia("(pointer: fine)").matches?$("#buyQ"):md.querySelector(".opt");if(a)a.focus()},30)}
@@ -408,7 +408,7 @@ md.addEventListener("click",function(e){if(e.target===md||e.target.closest("[dat
 addEventListener("keydown",function(e){if(e.key==="Escape"){closeBuy();closeDr()}});
 
 /* chi tiết sản phẩm + chọn cửa hàng gần nhất để đặt hàng */
-var pv=$("#pv"),PKEY="qeye_store";
+var pv=$("#pv"),PKEY="qeye_store",PRI="qeye-lens-quan-3.html";/* cửa hàng ưu tiên đặt hàng */
 function pvOpen(id){var p=byId[id];if(!p)return;var g=[p.img].concat(p.g||[]).filter(function(x,i,a){return x&&a.indexOf(x)===i});
  var hcm=ALL.filter(function(s){return /Hồ Chí Minh/.test(s.a)}),oth=ALL.filter(function(s){return !/Hồ Chí Minh/.test(s.a)});
  var opt=function(s){return '<option value="'+s.u+'">'+esc(s.n)+' – '+esc(s.a)+'</option>'};
@@ -419,7 +419,7 @@ function pvOpen(id){var p=byId[id];if(!p)return;var g=[p.img].concat(p.g||[]).fi
   '<div class="pvo"><b>Đặt hàng</b><label class="bq pvq"><span style="position:absolute;left:-9999px">Tìm cửa hàng gần nhất</span><input id="pvQ" type="search" placeholder="Tìm cửa hàng: quận, tỉnh thành…" autocomplete="off"></label><div id="pvR" class="pvr"></div>'+
   '<a class="pvz" href="'+ZALO+'" target="_blank" rel="noopener">Đại lý mua sỉ: hỏi giá qua Zalo</a></div></div>';
  var q=$("#pvQ"),R=$("#pvR"),link=function(s,tag){return '<a class="opt" href="'+s.u+'#'+encodeURIComponent(id)+'"><span><b>'+esc(s.n)+'</b><span>'+(tag?tag+' · ':'')+esc(s.a)+'</span></span><span aria-hidden="true">→</span></a>'};
- function pvFind(){var v=nz(q.value.trim());if(!v){var ls=ALL.filter(function(s){return s.u===last})[0];R.innerHTML=ls?link(ls,'Lần trước bạn chọn'):'';return}
+ function pvFind(){var v=nz(q.value.trim());if(!v){var pr=ALL.filter(function(s){return s.u===PRI})[0],ls=ALL.filter(function(s){return s.u===last&&s.u!==PRI})[0];R.innerHTML=(pr?link(pr,'Ưu tiên đặt hàng'):'')+(ls?link(ls,'Lần trước bạn chọn'):'');return}
   var L=ALL.filter(function(s){return nz(s.n+" "+s.a).indexOf(v)>=0}).slice(0,6);
   R.innerHTML=L.length?L.map(function(s){return link(s)}).join(""):'<p class="bq-e">Chưa có cửa hàng ở khu vực này. <a href="https://m.me/kinhaptrong.com.vn" target="_blank" rel="noopener">Nhắn Messenger</a> để được giao tận nơi.</p>'}
  q.addEventListener("input",pvFind);pvFind();
