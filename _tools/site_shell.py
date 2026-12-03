@@ -194,6 +194,7 @@ if __name__ == '__main__':
     content_page('lens-tham-my-che-seo-giac-mac.html')
     content_page('nuoc-ngam-lens-mua-hang-nao-tot-nhat.html')
     content_page('nuoc-nho-mat-deo-lens-giu-am-kinh-ap-trong.html')
+    content_page('nhu-cau-kinh-ap-trong-tai-viet-nam.html')
     content_page('kinh-ap-trong-mat-viet-han-tim-cua-hang.html')
     if os.path.exists(S + 'seo-local.json'):  # bài SEO địa phương (_tools/seo_local.py)
         live = [x for x in json.load(open(S + 'seo-local.json', encoding='utf-8')) if x['status'] in ('draft', 'published')]
