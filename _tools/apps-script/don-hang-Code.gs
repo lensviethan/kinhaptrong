@@ -31,8 +31,8 @@ function doPost(e) {
     var o = JSON.parse(e.postData.contents);
     var id = clean_(o['Mã đơn'], 40);
     var phone = String(o['Số điện thoại'] || '').replace(/[^\d+ ]/g, '').slice(0, 20);
-    if (!id || !/^QE[0-9A-Z]+$/.test(id) || phone.replace(/\D/g, '').length < 9) return out_({ ok: false, err: 'invalid' });
-    var store = String(o['_subject'] || '').replace(/^Đơn hàng mới\s*/, '').replace(/\s*-\s*QE[0-9A-Z]+$/, '');
+    if (!id || !/^[A-Z]{2}[0-9A-Z]{4,}$/.test(id) || phone.replace(/\D/g, '').length < 9) return out_({ ok: false, err: 'invalid' });
+    var store = String(o['_subject'] || '').replace(/^Đơn hàng mới\s*/, '').replace(/\s*-\s*[A-Z]{2}[0-9A-Z]+$/, '');
     lock.waitLock(20000);
     var sh = sheet_();
     // bỏ qua đơn gửi lại trùng mã (trình duyệt tự gửi lại khi mất mạng)
