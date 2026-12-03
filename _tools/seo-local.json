@@ -284,7 +284,7 @@
   "stores": [
    "qeye-lens-dien-bien-phu-ben-tre"
   ],
-  "status": "draft",
+  "status": "published",
   "date": "2026-12-01"
  },
  {
@@ -295,7 +295,7 @@
   "stores": [
    "qeye-lens-dien-bien-phu-cao-lanh"
   ],
-  "status": "draft",
+  "status": "published",
   "date": "2026-12-01"
  },
  {
@@ -306,7 +306,7 @@
   "stores": [
    "qeye-lens-sa-dec"
   ],
-  "status": "draft",
+  "status": "published",
   "date": "2026-12-01"
  },
  {
@@ -317,7 +317,7 @@
   "stores": [
    "qeye-lens-le-hong-phong-soc-trang"
   ],
-  "status": "draft",
+  "status": "published",
   "date": "2026-12-01"
  },
  {
@@ -328,7 +328,7 @@
   "stores": [
    "qeye-lens-tran-phu-bac-lieu"
   ],
-  "status": "draft",
+  "status": "published",
   "date": "2026-12-01"
  },
  {
@@ -339,7 +339,7 @@
   "stores": [
    "qeye-lens-le-loi-tra-vinh"
   ],
-  "status": "draft",
+  "status": "published",
   "date": "2026-12-02"
  },
  {
@@ -350,7 +350,7 @@
   "stores": [
    "qeye-lens-an-go-cong"
   ],
-  "status": "draft",
+  "status": "published",
   "date": "2026-12-02"
  },
  {
@@ -361,7 +361,7 @@
   "stores": [
    "qeye-lens-can-giuoc"
   ],
-  "status": "draft",
+  "status": "published",
   "date": "2026-12-02"
  },
  {
@@ -372,7 +372,7 @@
   "stores": [
    "qeye-lens-hon-dat"
   ],
-  "status": "draft",
+  "status": "published",
   "date": "2026-12-02"
  }
 ]
