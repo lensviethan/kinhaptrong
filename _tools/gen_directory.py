@@ -11,7 +11,7 @@ e = html.escape
 
 SPECIAL = [  # trang cửa hàng có sẵn
     dict(name='Luxury Lens Quận 3 HCM', area='Quận 3, TP Hồ Chí Minh', addr='49B Nguyễn Thông, Phường Nhiêu Lộc, Quận 3, Hồ Chí Minh', slug='luxury-lens-quan-3-hcm'),
-    dict(name='QEYE LENS HCM', area='TP Hồ Chí Minh', addr='Giao nhanh nội thành TP Hồ Chí Minh, các tỉnh 1-2 ngày', slug='qeye-lens-hcm'),
+    dict(name='QEYE LENS QUẬN 10', area='Quận 10, TP Hồ Chí Minh', addr='Giao nhanh nội thành TP Hồ Chí Minh, các tỉnh 1-2 ngày', slug='qeye-lens-hcm'),
     dict(name='QEYE LENS Tân Phú', area='Tân Phú, TP Hồ Chí Minh', addr='Store khu vực Tân Phú, giao hàng nhanh trong 30 phút', slug='qeye-lens-tan-binh'),
     dict(name='QEYE LENS Nha Trang', area='Nha Trang, Khánh Hòa', addr='Giao nhanh nội thành Nha Trang trong 30 phút; Phú Yên, Phan Rang 1-2 ngày', slug='lens-nha-trang'),
 ]

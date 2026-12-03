@@ -103,7 +103,7 @@ def build_home():
     P = json.load(open(S + 'prods.json'))
     t = t.replace('__PRODUCTS__', json.dumps(P, ensure_ascii=False).replace('</', '<\\/'))
     AR = json.load(open(S + 'areas.json'))
-    ALL = [dict(n='Luxury Lens Quận 3 HCM', a='Quận 3, TP Hồ Chí Minh', u='luxury-lens-quan-3-hcm.html'), dict(n='QEYE LENS HCM', a='TP Hồ Chí Minh', u='qeye-lens-hcm.html'), dict(n='QEYE LENS Tân Phú', a='Tân Phú, TP Hồ Chí Minh', u='qeye-lens-tan-binh.html'),
+    ALL = [dict(n='Luxury Lens Quận 3 HCM', a='Quận 3, TP Hồ Chí Minh', u='luxury-lens-quan-3-hcm.html'), dict(n='QEYE LENS QUẬN 10', a='Quận 10, TP Hồ Chí Minh', u='qeye-lens-hcm.html'), dict(n='QEYE LENS Tân Phú', a='Tân Phú, TP Hồ Chí Minh', u='qeye-lens-tan-binh.html'),
            dict(n='QEYE LENS Nha Trang', a='Nha Trang, Khánh Hòa', u='lens-nha-trang.html')] + [dict(n=x['name'], a=x['full'], u=x['slug'] + '.html') for x in json.load(open(S + 'stores2.json'))] + [dict(n='QEYE LENS ' + x['name'], a=x['full'], u=x['slug'] + '.html') for x in AR]
     t = t.replace('__ALLSTORES__', json.dumps(ALL, ensure_ascii=False))
     # bỏ khung cũ của trang mẫu
