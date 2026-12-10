@@ -374,5 +374,428 @@
   ],
   "status": "published",
   "date": "2026-12-02"
+ },
+ {
+  "slug": "mua-kinh-ap-trong-tp-hcm",
+  "kind": "vung",
+  "area": "TP HCM",
+  "full": "TP Hồ Chí Minh",
+  "region": "hcm",
+  "stores": [
+   "qeye-lens-sai-gon-quan-7",
+   "qeye-lens-343-binh-thanh",
+   "qeye-lens-hoang-ha-go-vap",
+   "qeye-lens-hoang-ha-tan-binh",
+   "qeye-lens-tan-anh-ngoc-phu-nhuan",
+   "qeye-lens-hoang-ha-quan-10",
+   "qeye-lens-so-1-thu-duc",
+   "luxury-lens-quan-3-hcm",
+   "qeye-lens-tin-tan-phu",
+   "qeye-lens-dien-bien-phu-quan-12",
+   "qeye-lens-sai-gon-quan-9",
+   "qeye-lens-sai-gon-new-quan-2",
+   "qeye-lens-tam-mat-quan-4",
+   "qeye-lens-tran-hung-dao-quan-5",
+   "qeye-lens-cong-ty-quan-6",
+   "qeye-lens-lien-tinh-quan-8",
+   "qeye-lens-hoang-ha-quan-11",
+   "qeye-lens-tan-tuc-binh-chanh"
+  ],
+  "status": "draft",
+  "date": "2026-12-10"
+ },
+ {
+  "slug": "mua-nuoc-ngam-lens-tp-hcm",
+  "kind": "ngam",
+  "city": "tp-hcm",
+  "area": "TP HCM",
+  "full": "TP Hồ Chí Minh",
+  "region": "hcm",
+  "stores": [
+   "qeye-lens-sai-gon-quan-7",
+   "qeye-lens-343-binh-thanh",
+   "qeye-lens-hoang-ha-go-vap",
+   "qeye-lens-hoang-ha-tan-binh",
+   "qeye-lens-tan-anh-ngoc-phu-nhuan",
+   "qeye-lens-hoang-ha-quan-10",
+   "qeye-lens-so-1-thu-duc",
+   "luxury-lens-quan-3-hcm",
+   "qeye-lens-tin-tan-phu",
+   "qeye-lens-dien-bien-phu-quan-12",
+   "qeye-lens-sai-gon-quan-9",
+   "qeye-lens-sai-gon-new-quan-2",
+   "qeye-lens-tam-mat-quan-4",
+   "qeye-lens-tran-hung-dao-quan-5",
+   "qeye-lens-cong-ty-quan-6",
+   "qeye-lens-lien-tinh-quan-8",
+   "qeye-lens-hoang-ha-quan-11",
+   "qeye-lens-tan-tuc-binh-chanh"
+  ],
+  "status": "draft",
+  "date": "2026-12-10"
+ },
+ {
+  "slug": "lens-han-quoc-chinh-hang-tp-hcm",
+  "kind": "han",
+  "city": "tp-hcm",
+  "area": "TP HCM",
+  "full": "TP Hồ Chí Minh",
+  "region": "hcm",
+  "stores": [
+   "qeye-lens-sai-gon-quan-7",
+   "qeye-lens-343-binh-thanh",
+   "qeye-lens-hoang-ha-go-vap",
+   "qeye-lens-hoang-ha-tan-binh",
+   "qeye-lens-tan-anh-ngoc-phu-nhuan",
+   "qeye-lens-hoang-ha-quan-10",
+   "qeye-lens-so-1-thu-duc",
+   "luxury-lens-quan-3-hcm",
+   "qeye-lens-tin-tan-phu",
+   "qeye-lens-dien-bien-phu-quan-12",
+   "qeye-lens-sai-gon-quan-9",
+   "qeye-lens-sai-gon-new-quan-2",
+   "qeye-lens-tam-mat-quan-4",
+   "qeye-lens-tran-hung-dao-quan-5",
+   "qeye-lens-cong-ty-quan-6",
+   "qeye-lens-lien-tinh-quan-8",
+   "qeye-lens-hoang-ha-quan-11",
+   "qeye-lens-tan-tuc-binh-chanh"
+  ],
+  "status": "draft",
+  "date": "2026-12-10"
+ },
+ {
+  "slug": "mua-kinh-ap-trong-mien-tay",
+  "kind": "vung",
+  "area": "Miền Tây",
+  "full": "các tỉnh Miền Tây",
+  "region": "mt",
+  "stores": [
+   "qeye-lens-hoang-ha-ninh-kieu",
+   "qeye-lens-cai-rang",
+   "qeye-lens-sao-viet-binh-thuy",
+   "qeye-lens-dien-bien-phu-vinh-long",
+   "qeye-lens-dien-bien-phu-my-tho",
+   "qeye-lens-au-viet-ca-mau",
+   "qeye-lens-dien-bien-phu-ben-tre",
+   "qeye-lens-dien-bien-phu-cao-lanh",
+   "qeye-lens-sa-dec",
+   "qeye-lens-le-hong-phong-soc-trang",
+   "qeye-lens-tran-phu-bac-lieu",
+   "qeye-lens-le-loi-tra-vinh",
+   "qeye-lens-an-go-cong",
+   "qeye-lens-can-giuoc",
+   "qeye-lens-hon-dat"
+  ],
+  "status": "draft",
+  "date": "2026-12-10"
+ },
+ {
+  "slug": "mua-kinh-ap-trong-binh-duong-dong-nai",
+  "kind": "vung",
+  "area": "Bình Dương – Đồng Nai",
+  "full": "Bình Dương và Đồng Nai",
+  "region": "dn",
+  "stores": [
+   "qeye-lens-nguon-sang-bien-hoa",
+   "qeye-lens-di-an",
+   "qeye-lens-ben-cat"
+  ],
+  "status": "draft",
+  "date": "2026-12-10"
+ },
+ {
+  "slug": "mua-nuoc-ngam-lens-can-tho",
+  "kind": "ngam",
+  "city": "can-tho",
+  "area": "Cần Thơ",
+  "full": "TP Cần Thơ",
+  "region": "mt",
+  "stores": [
+   "qeye-lens-hoang-ha-ninh-kieu",
+   "qeye-lens-cai-rang",
+   "qeye-lens-sao-viet-binh-thuy"
+  ],
+  "status": "todo",
+  "date": null
+ },
+ {
+  "slug": "lens-han-quoc-chinh-hang-can-tho",
+  "kind": "han",
+  "city": "can-tho",
+  "area": "Cần Thơ",
+  "full": "TP Cần Thơ",
+  "region": "mt",
+  "stores": [
+   "qeye-lens-hoang-ha-ninh-kieu",
+   "qeye-lens-cai-rang",
+   "qeye-lens-sao-viet-binh-thuy"
+  ],
+  "status": "todo",
+  "date": null
+ },
+ {
+  "slug": "mua-nuoc-ngam-lens-bien-hoa",
+  "kind": "ngam",
+  "city": "bien-hoa",
+  "area": "Biên Hòa",
+  "full": "TP Biên Hòa, Đồng Nai",
+  "region": "dn",
+  "stores": [
+   "qeye-lens-nguon-sang-bien-hoa"
+  ],
+  "status": "todo",
+  "date": null
+ },
+ {
+  "slug": "lens-han-quoc-chinh-hang-bien-hoa",
+  "kind": "han",
+  "city": "bien-hoa",
+  "area": "Biên Hòa",
+  "full": "TP Biên Hòa, Đồng Nai",
+  "region": "dn",
+  "stores": [
+   "qeye-lens-nguon-sang-bien-hoa"
+  ],
+  "status": "todo",
+  "date": null
+ },
+ {
+  "slug": "mua-nuoc-ngam-lens-binh-duong",
+  "kind": "ngam",
+  "city": "binh-duong",
+  "area": "Bình Dương",
+  "full": "Bình Dương (Dĩ An, Bến Cát)",
+  "region": "dn",
+  "stores": [
+   "qeye-lens-di-an",
+   "qeye-lens-ben-cat"
+  ],
+  "status": "todo",
+  "date": null
+ },
+ {
+  "slug": "lens-han-quoc-chinh-hang-binh-duong",
+  "kind": "han",
+  "city": "binh-duong",
+  "area": "Bình Dương",
+  "full": "Bình Dương (Dĩ An, Bến Cát)",
+  "region": "dn",
+  "stores": [
+   "qeye-lens-di-an",
+   "qeye-lens-ben-cat"
+  ],
+  "status": "todo",
+  "date": null
+ },
+ {
+  "slug": "mua-nuoc-ngam-lens-my-tho",
+  "kind": "ngam",
+  "city": "my-tho",
+  "area": "Mỹ Tho",
+  "full": "TP Mỹ Tho, Tiền Giang",
+  "region": "mt",
+  "stores": [
+   "qeye-lens-dien-bien-phu-my-tho"
+  ],
+  "status": "todo",
+  "date": null
+ },
+ {
+  "slug": "lens-han-quoc-chinh-hang-my-tho",
+  "kind": "han",
+  "city": "my-tho",
+  "area": "Mỹ Tho",
+  "full": "TP Mỹ Tho, Tiền Giang",
+  "region": "mt",
+  "stores": [
+   "qeye-lens-dien-bien-phu-my-tho"
+  ],
+  "status": "todo",
+  "date": null
+ },
+ {
+  "slug": "mua-nuoc-ngam-lens-vinh-long",
+  "kind": "ngam",
+  "city": "vinh-long",
+  "area": "Vĩnh Long",
+  "full": "TP Vĩnh Long, Vĩnh Long",
+  "region": "mt",
+  "stores": [
+   "qeye-lens-dien-bien-phu-vinh-long"
+  ],
+  "status": "todo",
+  "date": null
+ },
+ {
+  "slug": "lens-han-quoc-chinh-hang-vinh-long",
+  "kind": "han",
+  "city": "vinh-long",
+  "area": "Vĩnh Long",
+  "full": "TP Vĩnh Long, Vĩnh Long",
+  "region": "mt",
+  "stores": [
+   "qeye-lens-dien-bien-phu-vinh-long"
+  ],
+  "status": "todo",
+  "date": null
+ },
+ {
+  "slug": "mua-nuoc-ngam-lens-ben-tre",
+  "kind": "ngam",
+  "city": "ben-tre",
+  "area": "Bến Tre",
+  "full": "TP Bến Tre, Bến Tre",
+  "region": "mt",
+  "stores": [
+   "qeye-lens-dien-bien-phu-ben-tre"
+  ],
+  "status": "todo",
+  "date": null
+ },
+ {
+  "slug": "lens-han-quoc-chinh-hang-ben-tre",
+  "kind": "han",
+  "city": "ben-tre",
+  "area": "Bến Tre",
+  "full": "TP Bến Tre, Bến Tre",
+  "region": "mt",
+  "stores": [
+   "qeye-lens-dien-bien-phu-ben-tre"
+  ],
+  "status": "todo",
+  "date": null
+ },
+ {
+  "slug": "mua-nuoc-ngam-lens-dong-thap",
+  "kind": "ngam",
+  "city": "dong-thap",
+  "area": "Đồng Tháp",
+  "full": "Đồng Tháp (Cao Lãnh, Sa Đéc)",
+  "region": "mt",
+  "stores": [
+   "qeye-lens-dien-bien-phu-cao-lanh",
+   "qeye-lens-sa-dec"
+  ],
+  "status": "todo",
+  "date": null
+ },
+ {
+  "slug": "lens-han-quoc-chinh-hang-dong-thap",
+  "kind": "han",
+  "city": "dong-thap",
+  "area": "Đồng Tháp",
+  "full": "Đồng Tháp (Cao Lãnh, Sa Đéc)",
+  "region": "mt",
+  "stores": [
+   "qeye-lens-dien-bien-phu-cao-lanh",
+   "qeye-lens-sa-dec"
+  ],
+  "status": "todo",
+  "date": null
+ },
+ {
+  "slug": "mua-nuoc-ngam-lens-ca-mau",
+  "kind": "ngam",
+  "city": "ca-mau",
+  "area": "Cà Mau",
+  "full": "TP Cà Mau, Cà Mau",
+  "region": "mt",
+  "stores": [
+   "qeye-lens-au-viet-ca-mau"
+  ],
+  "status": "todo",
+  "date": null
+ },
+ {
+  "slug": "lens-han-quoc-chinh-hang-ca-mau",
+  "kind": "han",
+  "city": "ca-mau",
+  "area": "Cà Mau",
+  "full": "TP Cà Mau, Cà Mau",
+  "region": "mt",
+  "stores": [
+   "qeye-lens-au-viet-ca-mau"
+  ],
+  "status": "todo",
+  "date": null
+ },
+ {
+  "slug": "mua-nuoc-ngam-lens-soc-trang",
+  "kind": "ngam",
+  "city": "soc-trang",
+  "area": "Sóc Trăng",
+  "full": "TP Sóc Trăng, Sóc Trăng",
+  "region": "mt",
+  "stores": [
+   "qeye-lens-le-hong-phong-soc-trang"
+  ],
+  "status": "todo",
+  "date": null
+ },
+ {
+  "slug": "lens-han-quoc-chinh-hang-soc-trang",
+  "kind": "han",
+  "city": "soc-trang",
+  "area": "Sóc Trăng",
+  "full": "TP Sóc Trăng, Sóc Trăng",
+  "region": "mt",
+  "stores": [
+   "qeye-lens-le-hong-phong-soc-trang"
+  ],
+  "status": "todo",
+  "date": null
+ },
+ {
+  "slug": "mua-nuoc-ngam-lens-bac-lieu",
+  "kind": "ngam",
+  "city": "bac-lieu",
+  "area": "Bạc Liêu",
+  "full": "TP Bạc Liêu, Bạc Liêu",
+  "region": "mt",
+  "stores": [
+   "qeye-lens-tran-phu-bac-lieu"
+  ],
+  "status": "todo",
+  "date": null
+ },
+ {
+  "slug": "lens-han-quoc-chinh-hang-bac-lieu",
+  "kind": "han",
+  "city": "bac-lieu",
+  "area": "Bạc Liêu",
+  "full": "TP Bạc Liêu, Bạc Liêu",
+  "region": "mt",
+  "stores": [
+   "qeye-lens-tran-phu-bac-lieu"
+  ],
+  "status": "todo",
+  "date": null
+ },
+ {
+  "slug": "mua-nuoc-ngam-lens-tra-vinh",
+  "kind": "ngam",
+  "city": "tra-vinh",
+  "area": "Trà Vinh",
+  "full": "TP Trà Vinh, Trà Vinh",
+  "region": "mt",
+  "stores": [
+   "qeye-lens-le-loi-tra-vinh"
+  ],
+  "status": "todo",
+  "date": null
+ },
+ {
+  "slug": "lens-han-quoc-chinh-hang-tra-vinh",
+  "kind": "han",
+  "city": "tra-vinh",
+  "area": "Trà Vinh",
+  "full": "TP Trà Vinh, Trà Vinh",
+  "region": "mt",
+  "stores": [
+   "qeye-lens-le-loi-tra-vinh"
+  ],
+  "status": "todo",
+  "date": null
  }
 ]
