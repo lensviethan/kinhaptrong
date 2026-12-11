@@ -516,8 +516,8 @@
    "qeye-lens-cai-rang",
    "qeye-lens-sao-viet-binh-thuy"
   ],
-  "status": "todo",
-  "date": null
+  "status": "draft",
+  "date": "2026-12-11"
  },
  {
   "slug": "lens-han-quoc-chinh-hang-can-tho",
@@ -531,8 +531,8 @@
    "qeye-lens-cai-rang",
    "qeye-lens-sao-viet-binh-thuy"
   ],
-  "status": "todo",
-  "date": null
+  "status": "draft",
+  "date": "2026-12-11"
  },
  {
   "slug": "mua-nuoc-ngam-lens-bien-hoa",
@@ -544,8 +544,8 @@
   "stores": [
    "qeye-lens-nguon-sang-bien-hoa"
   ],
-  "status": "todo",
-  "date": null
+  "status": "draft",
+  "date": "2026-12-11"
  },
  {
   "slug": "lens-han-quoc-chinh-hang-bien-hoa",
@@ -557,8 +557,8 @@
   "stores": [
    "qeye-lens-nguon-sang-bien-hoa"
   ],
-  "status": "todo",
-  "date": null
+  "status": "draft",
+  "date": "2026-12-11"
  },
  {
   "slug": "mua-nuoc-ngam-lens-binh-duong",
@@ -571,8 +571,8 @@
    "qeye-lens-di-an",
    "qeye-lens-ben-cat"
   ],
-  "status": "todo",
-  "date": null
+  "status": "draft",
+  "date": "2026-12-11"
  },
  {
   "slug": "lens-han-quoc-chinh-hang-binh-duong",
