@@ -585,8 +585,8 @@
    "qeye-lens-di-an",
    "qeye-lens-ben-cat"
   ],
-  "status": "todo",
-  "date": null
+  "status": "draft",
+  "date": "2026-12-12"
  },
  {
   "slug": "mua-nuoc-ngam-lens-my-tho",
@@ -598,8 +598,8 @@
   "stores": [
    "qeye-lens-dien-bien-phu-my-tho"
   ],
-  "status": "todo",
-  "date": null
+  "status": "draft",
+  "date": "2026-12-12"
  },
  {
   "slug": "lens-han-quoc-chinh-hang-my-tho",
@@ -611,8 +611,8 @@
   "stores": [
    "qeye-lens-dien-bien-phu-my-tho"
   ],
-  "status": "todo",
-  "date": null
+  "status": "draft",
+  "date": "2026-12-12"
  },
  {
   "slug": "mua-nuoc-ngam-lens-vinh-long",
@@ -624,8 +624,8 @@
   "stores": [
    "qeye-lens-dien-bien-phu-vinh-long"
   ],
-  "status": "todo",
-  "date": null
+  "status": "draft",
+  "date": "2026-12-12"
  },
  {
   "slug": "lens-han-quoc-chinh-hang-vinh-long",
@@ -637,8 +637,8 @@
   "stores": [
    "qeye-lens-dien-bien-phu-vinh-long"
   ],
-  "status": "todo",
-  "date": null
+  "status": "draft",
+  "date": "2026-12-12"
  },
  {
   "slug": "mua-nuoc-ngam-lens-ben-tre",
