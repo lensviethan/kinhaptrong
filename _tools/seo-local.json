@@ -717,8 +717,8 @@
   "stores": [
    "qeye-lens-au-viet-ca-mau"
   ],
-  "status": "todo",
-  "date": null
+  "status": "draft",
+  "date": "2026-12-15"
  },
  {
   "slug": "mua-nuoc-ngam-lens-soc-trang",
@@ -730,8 +730,8 @@
   "stores": [
    "qeye-lens-le-hong-phong-soc-trang"
   ],
-  "status": "todo",
-  "date": null
+  "status": "draft",
+  "date": "2026-12-15"
  },
  {
   "slug": "lens-han-quoc-chinh-hang-soc-trang",
@@ -743,8 +743,8 @@
   "stores": [
    "qeye-lens-le-hong-phong-soc-trang"
   ],
-  "status": "todo",
-  "date": null
+  "status": "draft",
+  "date": "2026-12-15"
  },
  {
   "slug": "mua-nuoc-ngam-lens-bac-lieu",
@@ -756,8 +756,8 @@
   "stores": [
    "qeye-lens-tran-phu-bac-lieu"
   ],
-  "status": "todo",
-  "date": null
+  "status": "draft",
+  "date": "2026-12-15"
  },
  {
   "slug": "lens-han-quoc-chinh-hang-bac-lieu",
@@ -769,8 +769,8 @@
   "stores": [
    "qeye-lens-tran-phu-bac-lieu"
   ],
-  "status": "todo",
-  "date": null
+  "status": "draft",
+  "date": "2026-12-15"
  },
  {
   "slug": "mua-nuoc-ngam-lens-tra-vinh",
