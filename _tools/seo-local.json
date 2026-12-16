@@ -782,8 +782,8 @@
   "stores": [
    "qeye-lens-le-loi-tra-vinh"
   ],
-  "status": "todo",
-  "date": null
+  "status": "draft",
+  "date": "2026-12-16"
  },
  {
   "slug": "lens-han-quoc-chinh-hang-tra-vinh",
@@ -795,7 +795,7 @@
   "stores": [
    "qeye-lens-le-loi-tra-vinh"
   ],
-  "status": "todo",
-  "date": null
+  "status": "draft",
+  "date": "2026-12-16"
  }
 ]
