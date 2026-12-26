@@ -20,8 +20,8 @@ def dealer(n):
     return dict(name='QEYE LENS ' + n, area=a['full'], addr='Địa chỉ đang cập nhật', slug=a['slug'])
 
 REGIONS = [
-    ('tphcm', 'TP Hồ Chí Minh', [SPECIAL[0], SPECIAL[2]] + store2('hcm') + [dealer(x['name']) for x in A if x['group'] == 'hcm']),
-    ('mien-bac', 'Miền Bắc', [SPECIAL[1]] + [dealer(n) for n in ['Hà Nội', 'Hải Phòng', 'Quảng Ninh', 'Bắc Ninh', 'Hải Dương', 'Nam Định', 'Thái Bình']]),
+    ('tphcm', 'TP Hồ Chí Minh', [SPECIAL[0], SPECIAL[1], SPECIAL[2]] + store2('hcm') + [dealer(x['name']) for x in A if x['group'] == 'hcm']),
+    ('mien-bac', 'Miền Bắc', [dealer(n) for n in ['Hà Nội', 'Hải Phòng', 'Quảng Ninh', 'Bắc Ninh', 'Hải Dương', 'Nam Định', 'Thái Bình']]),
     ('mien-trung', 'Miền Trung và Tây Nguyên', [dealer(n) for n in ['Thanh Hóa', 'Nghệ An', 'Hà Tĩnh', 'Quảng Bình', 'Quảng Trị', 'Huế', 'Đà Nẵng', 'Quảng Ngãi', 'Quy Nhơn', 'Phú Yên']] + [SPECIAL[3]] + [dealer(n) for n in ['Ninh Thuận', 'Bình Thuận', 'Buôn Ma Thuột', 'Pleiku', 'Đà Lạt']]),
     ('mien-nam', 'Miền Nam', store2('vn') + [dealer(n) for n in ['Vũng Tàu', 'Biên Hòa', 'Thủ Dầu Một', 'Tây Ninh', 'Long An', 'Mỹ Tho', 'Bến Tre', 'Vĩnh Long', 'Trà Vinh', 'Cao Lãnh', 'An Giang', 'Châu Đốc', 'Cần Thơ', 'Hậu Giang', 'Sóc Trăng', 'Bạc Liêu', 'Cà Mau', 'Rạch Giá']]),
 ]
