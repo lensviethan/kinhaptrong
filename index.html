@@ -379,7 +379,7 @@ function pvOpen(id){var p=byId[id];if(!p)return;var g=[p.img].concat(p.g||[]).fi
   '<div class="pvo"><b>Đặt hàng</b><label class="bq pvq"><span style="position:absolute;left:-9999px">Tìm cửa hàng gần nhất</span><input id="pvQ" type="search" placeholder="Tìm cửa hàng: quận, tỉnh thành…" autocomplete="off"></label><div id="pvR" class="pvr"></div>'+
   '<a class="pvz" href="'+ZALO+'" target="_blank" rel="noopener">Đại lý mua sỉ: hỏi giá qua Zalo</a></div></div>';
  var q=$("#pvQ"),R=$("#pvR"),link=function(s,tag){return '<a class="opt" href="'+s.u+'#'+encodeURIComponent(id)+'"><span><b>'+esc(s.n)+'</b><span>'+(tag?tag+' · ':'')+esc(s.a)+'</span></span><span aria-hidden="true">→</span></a>'};
- function pvFind(){var v=nz(q.value.trim());if(!v){var pr=ALL.filter(function(s){return s.u===PRI})[0],ls=ALL.filter(function(s){return s.u===last&&s.u!==PRI})[0];R.innerHTML=(pr?link(pr,'Ưu tiên đặt hàng'):'')+(ls?link(ls,'Lần trước bạn chọn'):'');return}
+ function pvFind(){var v=nz(q.value.trim());if(!v){R.innerHTML=BUYORD.map(function(u){return ALL.filter(function(s){return s.u===u})[0]}).filter(Boolean).map(function(s){return link(s,s.u===PRI?'Ưu tiên đặt hàng':'')}).join("");return}
   var L=ALL.filter(function(s){return nz(s.n+" "+s.a).indexOf(v)>=0}).slice(0,6);
   R.innerHTML=L.length?L.map(function(s){return link(s)}).join(""):'<p class="bq-e">Chưa có cửa hàng ở khu vực này. <a href="https://m.me/kinhaptrong.com.vn" target="_blank" rel="noopener">Nhắn Messenger</a> để được giao tận nơi.</p>'}
  q.addEventListener("input",pvFind);pvFind();
