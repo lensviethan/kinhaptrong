@@ -30,7 +30,7 @@ def maps(addr):
 # ---------- hàng đợi ----------
 def stores_by_slug():
     S = {x['slug']: x for x in json.load(open(T + 'stores2.json', encoding='utf-8'))}
-    S['luxury-lens-quan-3-hcm'] = dict(name='Luxury Lens Quận 3 HCM', short='Quận 3', full='Quận 3, TP Hồ Chí Minh',
+    S['luxury-lens-quan-3-hcm'] = dict(name='Luxury Lens Shop Hồ Chí Minh', short='Quận 3', full='Quận 3, TP Hồ Chí Minh',
                                        addr='49B Nguyễn Thông, Phường Nhiêu Lộc, Quận 3, TP Hồ Chí Minh', group='hcm', slug='luxury-lens-quan-3-hcm')
     return S
 
