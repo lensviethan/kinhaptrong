@@ -11,7 +11,7 @@ e = html.escape
 
 SPECIAL = [  # trang cửa hàng có sẵn
     dict(name='Luxury Lens Shop Hồ Chí Minh', area='Quận 3, TP Hồ Chí Minh', addr='49B Nguyễn Thông, Phường Nhiêu Lộc, Quận 3, Hồ Chí Minh', slug='luxury-lens-quan-3-hcm'),
-    dict(name='Luxury Lens Shop Hà Nội', area='Hà Nội', addr='Giao nhanh nội thành TP Hà Nội 24h, các tỉnh lân cận khu vực phía bắc 1-2 ngày', slug='qeye-lens-hcm'),
+    dict(name='Luxury Lens Shop Hà Nội', area='Hà Nội', addr='Giao nhanh nội thành TP Hà Nội 24h, các tỉnh lân cận khu vực phía bắc 1-2 ngày', slug='qeye-lens-ha-noi'),
     dict(name='QEYE LENS Tân Phú', area='Tân Phú, TP Hồ Chí Minh', addr='Store khu vực Tân Phú, giao hàng nhanh trong 30 phút', slug='qeye-lens-tan-binh'),
     dict(name='QEYE LENS Nha Trang', area='Nha Trang, Khánh Hòa', addr='Giao nhanh nội thành Nha Trang trong 30 phút; Phú Yên, Phan Rang 1-2 ngày', slug='lens-nha-trang'),
 ]
@@ -21,7 +21,7 @@ def dealer(n):
 
 REGIONS = [
     ('tphcm', 'TP Hồ Chí Minh', [SPECIAL[0], SPECIAL[1], SPECIAL[2]] + store2('hcm') + [dealer(x['name']) for x in A if x['group'] == 'hcm']),
-    ('mien-bac', 'Miền Bắc', [dealer(n) for n in ['Hà Nội', 'Hải Phòng', 'Quảng Ninh', 'Bắc Ninh', 'Hải Dương', 'Nam Định', 'Thái Bình']]),
+    ('mien-bac', 'Miền Bắc', [dealer(n) for n in ['Hải Phòng', 'Quảng Ninh', 'Bắc Ninh', 'Hải Dương', 'Nam Định', 'Thái Bình']]),
     ('mien-trung', 'Miền Trung và Tây Nguyên', [dealer(n) for n in ['Thanh Hóa', 'Nghệ An', 'Hà Tĩnh', 'Quảng Bình', 'Quảng Trị', 'Huế', 'Đà Nẵng', 'Quảng Ngãi', 'Quy Nhơn', 'Phú Yên']] + [SPECIAL[3]] + [dealer(n) for n in ['Ninh Thuận', 'Bình Thuận', 'Buôn Ma Thuột', 'Pleiku', 'Đà Lạt']]),
     ('mien-nam', 'Miền Nam', store2('vn') + [dealer(n) for n in ['Vũng Tàu', 'Biên Hòa', 'Thủ Dầu Một', 'Tây Ninh', 'Long An', 'Mỹ Tho', 'Bến Tre', 'Vĩnh Long', 'Trà Vinh', 'Cao Lãnh', 'An Giang', 'Châu Đốc', 'Cần Thơ', 'Hậu Giang', 'Sóc Trăng', 'Bạc Liêu', 'Cà Mau', 'Rạch Giá']]),
 ]

@@ -42,9 +42,9 @@ def head_block(s, f):
     g = [ORG]
     if f == 'index.html':
         g.append({"@type": "WebSite", "@id": BASE + "#website", "url": BASE, "name": "Qeye Lens", "inLanguage": "vi", "publisher": {"@id": BASE + "#org"}})
-    elif f in AREAS or f in ('luxury-lens-quan-3-hcm.html', 'qeye-lens-hcm.html', 'qeye-lens-tan-binh.html', 'lens-nha-trang.html'):
+    elif f in AREAS or f in ('luxury-lens-quan-3-hcm.html', 'qeye-lens-ha-noi.html', 'qeye-lens-tan-binh.html', 'lens-nha-trang.html'):
         name = unesc(re.search(r'<h1>(.*?)(?: – .*)?</h1>', s).group(1))
-        area = AREAS[f]['full'] if f in AREAS else {'luxury-lens-quan-3-hcm.html': 'Quận 3, TP Hồ Chí Minh', 'qeye-lens-hcm.html': 'Hà Nội', 'qeye-lens-tan-binh.html': 'Tân Phú, TP Hồ Chí Minh', 'lens-nha-trang.html': 'Nha Trang, Khánh Hòa'}[f]
+        area = AREAS[f]['full'] if f in AREAS else {'luxury-lens-quan-3-hcm.html': 'Quận 3, TP Hồ Chí Minh', 'qeye-lens-ha-noi.html': 'Hà Nội', 'qeye-lens-tan-binh.html': 'Tân Phú, TP Hồ Chí Minh', 'lens-nha-trang.html': 'Nha Trang, Khánh Hòa'}[f]
         tel = re.search(r'href="tel:(\d+)"', s)
         g.append({"@type": "Store", "@id": can + "#store", "name": name, "url": can, "image": img, "description": desc,
                   "telephone": '+84' + tel.group(1)[1:] if tel else TEL, "areaServed": area, "priceRange": "₫₫",
