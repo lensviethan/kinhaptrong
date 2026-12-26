@@ -4,7 +4,7 @@
  * Triển khai: Deploy > New deployment > Web app; Execute as: Me; Who has access: Anyone.
  */
 var SHEET_ID = '1L6SG__ECYpLzleSEURnLitsQU4sdOKuVSe8J4MjquRY';
-var EMAILS = 'matviethanlens@gmail.com,lensviethan@gmail.com';
+var EMAILS = 'lensviethan@gmail.com';
 var HEAD = ['Thời gian', 'Mã đơn', 'Cửa hàng', 'Họ tên', 'Số điện thoại', 'Địa chỉ', 'Ghi chú', 'Chi tiết đơn hàng', 'Tạm tính', 'Trang đặt hàng', 'Trạng thái'];
 
 function sheet_() {
